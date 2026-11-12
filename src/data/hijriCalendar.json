@@ -2,7 +2,7 @@
   "metadata": {
     "source": "ACJU Sri Lanka (All Ceylon Jamiyyathul Ulama)",
     "description": "Historical Hijri calendar data based on official moon sighting in Sri Lanka",
-    "lastUpdated": "2026-10-16"
+    "lastUpdated": "2026-11-12"
   },
   "hijriMonths": [
     {
@@ -2421,13 +2421,21 @@
       "monthName": "Jumada al-Awwal",
       "gregorianStart": "2026-10-13",
       "days": 30,
-      "status": "ongoing"
+      "status": "completed"
     },
     {
       "hijriYear": 1448,
       "hijriMonth": 6,
       "monthName": "Jumada al-Akhirah",
       "gregorianStart": "2026-11-12",
+      "days": 30,
+      "status": "ongoing"
+    },
+    {
+      "hijriYear": 1448,
+      "hijriMonth": 7,
+      "monthName": "Rajab",
+      "gregorianStart": "2026-12-12",
       "days": 30,
       "status": "upcoming"
     }
